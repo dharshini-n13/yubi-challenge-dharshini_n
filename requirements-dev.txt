@@ -1,0 +1,8 @@
+-r requirements.txt
+attrs==26.1.0
+hypothesis==6.131.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pytest==8.3.5
+sortedcontainers==2.4.0

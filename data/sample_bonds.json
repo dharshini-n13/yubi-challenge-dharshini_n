@@ -1,0 +1,31 @@
+{
+  "description": "Illustrative synthetic term sheets (not real securities) exercising the awkward conventions.",
+  "valuation_date": "2025-03-14",
+  "bonds": [
+    {"name": "GOV-2032 ACT/ACT semi", "issue_date": "2022-04-08", "maturity_date": "2032-04-08",
+     "coupon_rate": "0.0710", "frequency": 2, "day_count": "ACT/ACT ICMA", "yield": "0.0685"},
+    {"name": "CORP-2028 30/360 quarterly", "issue_date": "2023-06-30", "maturity_date": "2028-06-30",
+     "coupon_rate": "0.0925", "frequency": 4, "day_count": "30/360", "clean_price": "101.35"},
+    {"name": "ZERO-2029 ACT/365F", "issue_date": "2024-01-15", "maturity_date": "2029-01-15",
+     "coupon_rate": "0", "frequency": 1, "day_count": "ACT/365F", "clean_price": "73.80"},
+    {"name": "EOM-2030 leap-day issue", "issue_date": "2020-02-29", "maturity_date": "2030-02-28",
+     "coupon_rate": "0.0600", "frequency": 2, "day_count": "30E/360", "eom": true, "yield": "0.0710"},
+    {"name": "STUB-2034 short first coupon", "issue_date": "2024-11-20", "maturity_date": "2034-08-31",
+     "coupon_rate": "0.0850", "frequency": 2, "day_count": "ACT/360", "stub": "SHORT", "clean_price": "99.10"},
+    {"name": "STUB-2034 long first coupon", "issue_date": "2024-11-20", "maturity_date": "2034-08-31",
+     "coupon_rate": "0.0850", "frequency": 2, "day_count": "ACT/ACT ISDA", "stub": "LONG", "clean_price": "99.10"},
+    {"name": "ADJ-2030 modified-following", "issue_date": "2023-09-29", "maturity_date": "2030-09-29",
+     "coupon_rate": "0.0780", "frequency": 4, "day_count": "ACT/365F", "weekends_only": true,
+     "holidays": ["2025-03-31", "2025-06-30"], "payment_convention": "MODIFIED_FOLLOWING", "yield": "0.0760"},
+    {"name": "CALLABLE-2036 (call 2028/2031)", "issue_date": "2021-09-15", "maturity_date": "2036-09-15",
+     "coupon_rate": "0.0790", "frequency": 2, "day_count": "ACT/ACT ICMA",
+     "calls": [{"date": "2028-09-15", "price": "102"}, {"date": "2031-09-15", "price": "101"}],
+     "clean_price": "104.50"},
+    {"name": "MONTHLY-2027 ACT/365F", "issue_date": "2024-05-10", "maturity_date": "2027-05-10",
+     "coupon_rate": "0.1100", "frequency": 12, "day_count": "ACT/365F", "clean_price": "100.40"},
+    {"name": "SETTLE-ON-COUPON-DATE", "issue_date": "2015-03-14", "maturity_date": "2030-03-14",
+     "coupon_rate": "0.0725", "frequency": 2, "day_count": "ACT/ACT ICMA", "yield": "0.0690"},
+    {"name": "SINGLE-REMAINING-CASHFLOW", "issue_date": "2022-05-15", "maturity_date": "2025-05-15",
+     "coupon_rate": "0.0800", "frequency": 1, "day_count": "30/360", "clean_price": "100.05"}
+  ]
+}
